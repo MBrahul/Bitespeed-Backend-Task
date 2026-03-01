@@ -1,17 +1,15 @@
 import express from 'express';
-import {configDotenv} from 'dotenv';
+import { config } from 'dotenv';
+config();
 import identifyRouter from './routes/identifyRoutes.js';
-
-configDotenv();
 
 const app = express();
 const PORT = process.env.PORT || 5500;
 
-
 app.use('/identify',identifyRouter);
 
 app.use((req,res)=>{
-    res.end("Route not found");
+    res.end("Route Not Found");
 })
 
 app.listen(PORT,()=>{
