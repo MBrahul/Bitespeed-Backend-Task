@@ -6,6 +6,9 @@ import identifyRouter from './routes/identifyRoutes.js';
 const app = express();
 const PORT = process.env.PORT || 5500;
 
+
+app.use(express.json());
+
 app.use('/identify',identifyRouter);
 
 app.use((req,res)=>{
