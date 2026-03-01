@@ -48,15 +48,12 @@ Both fields are optional, but at least one must be provided.
   "contact": {
     "primaryContatctId": 1,
     "emails": [
-      "lorraine@hillvalley.edu",
       "mcfly@hillvalley.edu"
     ],
     "phoneNumbers": [
       "123456"
     ],
-    "secondaryContactIds": [
-      23
-    ]
+    "secondaryContactIds": []
   }
 }
 ```
