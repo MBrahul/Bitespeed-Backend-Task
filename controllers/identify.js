@@ -1,6 +1,9 @@
-export const handleIdentify = (req,res)=>{
+
+
+export const handleIdentify = async (req,res)=>{
     try {
-        res.send("This is identify route");
+        const {email , phoneNumber} = req.body;
+
     } catch (error) {
         
     }
