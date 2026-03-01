@@ -1,17 +1,17 @@
 export const checkInputConstraints = (req, res, next) => {
     try {
         if (!req.body) {
-            res.json({
+            res.status(400).json({
                 status: false,
-                msg: "Either phone or email should be given."
+                message: "Either phone or email should be given."
             });
             return;
         }
         const { email, phoneNumber } = req.body;
         if (!email && !phoneNumber) {
-            res.json({
+            res.status(400).json({
                 status: false,
-                msg: "Either phone or email should be given."
+                message: "Either phone or email should be given."
             });
         }
         else next();
