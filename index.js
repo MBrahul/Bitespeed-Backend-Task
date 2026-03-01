@@ -11,8 +11,10 @@ app.use(express.json());
 
 app.use('/identify',identifyRouter);
 
+
+// for other undefined routes
 app.use((req,res)=>{
-    res.end("Route Not Found");
+    res.status(404).end("Not found !");
 })
 
 
